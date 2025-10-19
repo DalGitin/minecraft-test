@@ -1,0 +1,10 @@
+{
+  "key.minecraft-test.open_message_screen": "Open Message Screen",
+  "category.minecraft-test.general": "Minecraft Test Mod",
+  "screen.minecraft-test.message.title": "Send Message",
+  "text.minecraft-test.message_input": "Message Input",
+  "text.minecraft-test.message_placeholder": "Enter your message here...",
+  "text.minecraft-test.instruction": "Type your message and press Enter or click Send",
+  "button.minecraft-test.send": "Send",
+  "button.minecraft-test.close": "Close"
+}

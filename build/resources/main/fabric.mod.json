@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft-test",
+  "version": "1.0.0",
+  "name": "Minecraft Test Mod",
+  "description": "A mod that demonstrates Protobuf messaging and PostgreSQL integration",
+  "authors": [
+    "Example"
+  ],
+  "contact": {
+    "homepage": "https://example.com/",
+    "sources": "https://github.com/example/minecraft-test"
+  },
+  "license": "MIT",
+  "icon": "assets/minecraft-test/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.minecrafttest.MinecraftTestMod"
+    ],
+    "client": [
+      "com.example.minecrafttest.MinecraftTestModClient"
+    ]
+  },
+  "mixins": [
+    "minecraft-test.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

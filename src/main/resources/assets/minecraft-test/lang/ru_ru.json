@@ -1,0 +1,10 @@
+{
+  "key.minecraft-test.open_message_screen": "Открыть экран сообщений",
+  "category.minecraft-test.general": "Мод Minecraft Test",
+  "screen.minecraft-test.message.title": "Отправить сообщение",
+  "text.minecraft-test.message_input": "Ввод сообщения",
+  "text.minecraft-test.message_placeholder": "Введите ваше сообщение здесь...",
+  "text.minecraft-test.instruction": "Введите ваше сообщение и нажмите Enter или кнопку Отправить",
+  "button.minecraft-test.send": "Отправить",
+  "button.minecraft-test.close": "Закрыть"
+}
